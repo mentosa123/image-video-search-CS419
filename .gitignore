@@ -1,0 +1,28 @@
+# Byte-compiled / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Streamlit & runtime caches
+.streamlit/
+artifacts/
+.artifact_cache/
+dist/
+*.zip
+*.egg-info/
+build/
+
+# IDE & OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Optional local demo media / logs
+*.log
+*.mp4
+*.mov
