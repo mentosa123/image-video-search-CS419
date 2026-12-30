@@ -159,4 +159,4 @@ Attach `dist/commons_clip_faiss_v1.0.0.zip` to a **public** GitHub Release tagge
 ### 7. Retrieval Core & AI Tool Disclosure
 
 * **Retrieval core:** OpenCLIP (`ViT-B-32`, `openai`, L2-normalized embeddings) + FAISS (`IndexFlatIP`) over Wikimedia Commons metadata (`metadata.jsonl`), with optional cached Commons `imageinfo` hydration.
-* **AI tools used:** Document every AI tool used during development and what it produced (e.g., architecture planning, `src/artifact_loader.py`, `src/retriever.py`, `src/app.py`, `scripts/build_bundle.py`, and `README.md`), plus any manual testing/edits. If no AI tools were used, state that explicitly here and in the report or slide deck.
+* **AI tools used:** GEMINI for code generation
