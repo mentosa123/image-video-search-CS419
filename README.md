@@ -123,7 +123,7 @@ Attach `dist/commons_clip_faiss_v1.0.0.zip` to a **public** GitHub Release tagge
 
 * **macOS / Linux (Bash / Zsh):**
   ```bash
-  export BUNDLE_URL="[https://github.com/](https://github.com/)<owner>/<repo>/releases/download/v1.0.0/commons_clip_faiss_v1.0.0.zip"
+  export BUNDLE_URL="[https://github.com/](https://github.com/)mentosa123/image-video-search-CS419/releases/download/v1.0.0/commons_clip_faiss_v1.0.0.zip"
   export BUNDLE_VERSION="v1.0.0"
   export BUNDLE_SHA256="<lowercase-sha256>"
   export ARTIFACTS_DIR="artifacts"
@@ -132,7 +132,7 @@ Attach `dist/commons_clip_faiss_v1.0.0.zip` to a **public** GitHub Release tagge
 
 * **Windows (PowerShell):**
   ```powershell
-  $env:BUNDLE_URL="[https://github.com/](https://github.com/)<owner>/<repo>/releases/download/v1.0.0/commons_clip_faiss_v1.0.0.zip"
+  $env:BUNDLE_URL="[https://github.com/](https://github.com/)mentosa123/image-video-search-CS419/releases/download/v1.0.0/commons_clip_faiss_v1.0.0.zip"
   $env:BUNDLE_VERSION="v1.0.0"
   $env:BUNDLE_SHA256="<lowercase-sha256>"
   $env:ARTIFACTS_DIR="artifacts"
