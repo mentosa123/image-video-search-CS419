@@ -11,7 +11,7 @@ import torch
 from PIL import Image, ImageOps
 
 from artifact_loader import ArtifactError, BundleConfig, ensure_artifacts
-from retriever import MediaRetriever
+from retriver import MediaRetriever
 
 DEFAULT_URL = "https://github.com/<owner>/<repo>/releases/download/v1.0.0/commons_clip_faiss_v1.0.0.zip"
 DEFAULT_VERSION = "v1.0.0"
