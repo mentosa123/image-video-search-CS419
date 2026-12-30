@@ -123,18 +123,18 @@ Attach `dist/commons_clip_faiss_v1.0.0.zip` to a **public** GitHub Release tagge
 
 * **macOS / Linux (Bash / Zsh):**
   ```bash
-  export BUNDLE_URL="[https://github.com/](https://github.com/)mentosa123/image-video-search-CS419/releases/download/v1.0.0/commons_clip_faiss_v1.0.0.zip"
+  export BUNDLE_URL="https://github.com/mentosa123/image-video-search-CS419/releases/download/v1.0.0/commons_clip_faiss_v1.0.0.zip"
   export BUNDLE_VERSION="v1.0.0"
-  export BUNDLE_SHA256="<lowercase-sha256>"
+  export BUNDLE_SHA256="f42208b3a8334b710d2bcbec129a32d4293361911807392652c0b95d0c1f105a"
   export ARTIFACTS_DIR="artifacts"
   PYTHONPATH=src streamlit run src/app.py
   ```
 
 * **Windows (PowerShell):**
   ```powershell
-  $env:BUNDLE_URL="[https://github.com/](https://github.com/)mentosa123/image-video-search-CS419/releases/download/v1.0.0/commons_clip_faiss_v1.0.0.zip"
+  $env:BUNDLE_URL="https://github.com/mentosa123/image-video-search-CS419/releases/download/v1.0.0/commons_clip_faiss_v1.0.0.zip"
   $env:BUNDLE_VERSION="v1.0.0"
-  $env:BUNDLE_SHA256="<lowercase-sha256>"
+  $env:BUNDLE_SHA256="f42208b3a8334b710d2bcbec129a32d4293361911807392652c0b95d0c1f105a"
   $env:ARTIFACTS_DIR="artifacts"
   $env:PYTHONPATH="src"; streamlit run src/app.py
   ```
